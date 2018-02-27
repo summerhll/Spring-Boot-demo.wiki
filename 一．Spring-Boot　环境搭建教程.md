@@ -10,7 +10,7 @@
 ![](https://github.com/summerhll/Spring-Boot-demo/blob/master/describe/4.png)
 5. 输入项目名称，点击Finish,至此 配置完成
 ![](https://github.com/summerhll/Spring-Boot-demo/blob/master/describe/5.png)
-6. 删除多余的文件：.mvn,mvnw,mvnw.cmd
+6. 删除多余的文件：.mvn，mvnw，mvnw.cmd
 ![](https://github.com/summerhll/Spring-Boot-demo/blob/master/describe/6.png)
 
 删除后的效果为：
