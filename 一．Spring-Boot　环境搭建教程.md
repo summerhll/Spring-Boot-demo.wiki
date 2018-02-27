@@ -18,3 +18,6 @@
 ![](https://github.com/summerhll/Spring-Boot-demo/blob/master/describe/7.png)
 
 至此，环境搭建完成，下面就可以开始做demo 了。
+
+参考网址：
+https://www.cnblogs.com/weizaibug/p/6657077.html
