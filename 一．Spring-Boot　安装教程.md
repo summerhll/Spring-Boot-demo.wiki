@@ -12,7 +12,9 @@
 ![](https://github.com/summerhll/Spring-Boot-demo/blob/master/describe/5.png)
 6. 删除多余的文件：.mvn,mvnw,mvnw.cmd
 ![](https://github.com/summerhll/Spring-Boot-demo/blob/master/describe/6.png)
+
 删除后的效果为：
+
 ![](https://github.com/summerhll/Spring-Boot-demo/blob/master/describe/7.png)
 
 至此，环境搭建完成，下面就可以开始做demo 了。
